@@ -1,0 +1,4 @@
+.game-section .game-layout{grid-template-columns:minmax(220px,.55fr) minmax(0,1.45fr);align-items:start}
+.game-section .game-board{min-height:760px}
+.game-section .embedded-game iframe{height:700px;min-height:700px}
+@media(max-width:760px){.game-section .game-layout{grid-template-columns:1fr}.game-section .game-board{min-height:0}.game-section .embedded-game iframe{height:620px;min-height:620px}}

@@ -1,0 +1,4 @@
+#posters .poster-grid{grid-template-columns:minmax(280px,680px);justify-content:center}
+#posters .poster-reference{height:auto;min-height:520px;background:var(--forest);padding:0}
+#posters .poster-reference img{position:relative;inset:auto;width:100%;height:auto;display:block;object-fit:contain;background:var(--forest);filter:saturate(.72) sepia(.2)}
+@media(max-width:760px){#posters .poster-grid{grid-template-columns:minmax(0,1fr)}#posters .poster-reference{min-height:0}}

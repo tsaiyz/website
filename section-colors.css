@@ -1,0 +1,11 @@
+/* 影片：暖橄欖綠放映室；關係圖：米白檔案紙張，讓兩個區塊明確區分。 */
+#screenings{background:#26371d;color:#f8f2d8;position:relative;overflow:hidden;width:100%;max-width:none;margin-left:0;margin-right:0;padding-left:max(26px,calc((100vw - 1180px)/2));padding-right:max(26px,calc((100vw - 1180px)/2))}
+#screenings::before{content:'SCREENING ROOM / 03';position:absolute;right:5%;top:42px;color:rgba(233,169,22,.48);font:700 11px var(--display);letter-spacing:.2em}
+#screenings .section-heading>p:last-child{color:#cbd3b6}
+#screenings .video-card{background:#111b0d;border-color:#7f8b5c;box-shadow:12px 12px 0 rgba(6,26,4,.3)}
+#screenings .video-card video{background:#10180d}
+#screenings .video-info{border-left-color:rgba(248,242,216,.42)}
+#screenings .text-link{color:#f8f2d8}
+#map{background:#f8f2d8;color:#0b2807}
+#map .section-heading>p:last-child{color:#586249}
+@media(max-width:760px){#screenings{padding-left:16px;padding-right:16px}#screenings::before{right:16px;top:25px;font-size:9px}}
